@@ -8,7 +8,7 @@
 
 ### 👨‍💻 Sobre Mim
 
-Olá! Eu sou o **Mateus**, tenho 272 anos, moro em São Paulo e sou apaixonado por programação e games. 🎮
+Olá! Eu sou o **Mateus**, tenho 27 anos, moro em São Paulo e sou apaixonado por programação e games. 🎮
 
 Minha jornada na tecnologia começou lá em **2012** customizando páginas no *Blogger* (sim, aqueles blogs nostálgicos! 😄). Foi ali que dei meus primeiros passos com **HTML**, inserindo chats, web rádios e ajustando layouts. 
 
